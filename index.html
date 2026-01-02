@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nikhil Khairnar — Portfolio</title>
+  <meta name="description" content="Nikhil Khairnar — Web Developer. Front-end development, responsive websites, and creative UI experiences." />
+  <meta name="keywords" content="web developer, portfolio, front-end, HTML, CSS, JavaScript, Nikhil Khairnar" />
+  <meta name="author" content="Nikhil Khairnar" />
+  <meta name="theme-color" content="#2A004E" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Nikhil Khairnar — Portfolio" />
+  <meta property="og:description" content="Front-end developer building modern responsive websites using HTML, CSS & JavaScript." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/Cod.jpeg.jpg" />
+
+  <!-- Minimal FOUC-prevention: apply saved theme before CSS loads -->
+  <script>
+    (function () {
+      try {
+        const saved = localStorage.getItem('theme');
+        document.documentElement.setAttribute('data-theme', saved || 'dark');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#main" aria-hidden="false">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="#home" class="logo">MyPortfolio</a>
+
+      <div class="header-controls">
+        <!-- Accessible menu toggle -->
+        <button id="menuToggle" class="menu-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
+          ☰
+        </button>
+
+        <!-- Theme toggle (JS will wire this up) -->
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+          🌙
+        </button>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <ul id="nav-links" class="nav-list">
+          <li><a href="#home" class="nav-link active-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" role="main">
+    <!-- Home Section -->
+    
+    <section id="home" aria-labelledby="home-heading">
+  <div class="hero">
+    <h1 id="home-heading">
+      Heyy!!😎, I'm <span class="highlight">Nikhil Khairnar</span><br />
+      <span id="typewriter"></span>
+    </h1>
+    <p class="lead">A passionate Web Developer crafting modern websites with love & code.</p>
+  </div>
+</section>
+
+
+    <!-- About Section -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="about-container">
+        <figure>
+          <img src="images/pf-pic.jpg" alt="Profile — Nikhil Khairnar" class="profile-img" width="150" height="150" loading="lazy" />
+        </figure>
+
+        <h2 id="about-heading">About Me</h2>
+        <p>Hello! I'm Nikhil Khairnar, a web developer who builds stunning and functional web experiences using HTML, CSS, and JavaScript.</p>
+        <p>Though this portfolio is a creative sample, it reflects my enthusiasm and dedication toward front-end development. I'm curious about new technologies and passionate about turning ideas into real products.</p>
+        <p>Outside of coding, I enjoy sketching, listening to retro music, and exploring sci-fi movies.</p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <!-- Work Section -->
+<section id="work" aria-labelledby="work-heading">
+  <div class="work-container">
+    <h2 id="work-heading">My Work</h2>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="projects">Projects</button>
+      <button class="tab-btn" data-tab="certificates">Certifications</button>
+    </div>
+
+    <!-- Projects Content -->
+<div id="projects" class="tab-content active">
+  <div class="project-grid">
+    <article class="project-card">
+      <h4>Portfolio Website</h4>
+      <p>The Website Which You Are Exploring Is My Personal Website Built Using HTML, CSS and JavaScript.</p>
+    </article>
+
+    <article class="project-card">
+      <h4>Calculator</h4>
+      <p>A simple python calculator for addition,subtraction,multiplication,division operations.</p>
+
+      <video controls muted autoplay loop width="100%" poster="Project Recordings/thumbnail.jpg">
+
+        <source src="Project Recordings/CALCULATOR.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </article>
+
+    <!-- 🆕 Python Quiz -->
+    <article class="project-card">
+      <h4>Python Quiz App</h4>
+      <p>A command-line quiz app built using Python with user score tracking and dynamic questions.</p>
+
+      <video controls muted autoplay loop width="100%" poster="Project Recordings/thumbnail.jpg">
+
+        <source src="Project Recordings/PYTHON QUIZ REC.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </article> 
+  </div>
+</div>
+
+
+    <!-- Certificates Content -->
+    <div id="certificates" class="tab-content">
+  <div class="certificate-grid">
+
+    <!-- First certificate -->
+    <div class="certificate-card">
+      <a href="CERTIFICATIONS/Thumbnails(vertical certificates)/ALTAIR DATA SCIENCE MASTER VIRTUAL INTERNSHIP_page-0001.jpg"_blank">
+        <img src="CERTIFICATIONS/Thumbnails(vertical certificates)/ALTAIR DATA SCIENCE MASTER VIRTUAL INTERNSHIP_page-0001.jpg" 
+             alt="Altair Data Science Master Virtual Internship">
+      </a>
+      <p><strong>Data Science Master Virtual Internship</strong><br>Altair & EduSkills</p>
+    </div>
+
+    <!-- Second certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Machine Learning Professional Certication.pdf" target="_blank">
+        <img src="certifications/Machine Learning Professional Certication_page-0001.jpg" 
+             alt="Machine Learning Professional Certification">
+      </a>
+      <p><strong>Machine Learning Professional Certification</strong><br>RapidMiner / Altair</p>
+    </div>
+
+     <!-- Third certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Machine Learning Master Certication_page-0001.jpg" target="_blank">
+        <img src="certifications/Machine Learning Master Certication_page-0001.jpg" 
+             alt="Machine Learning Master Certification">
+      </a>
+      <p><strong>Machine Learning Master Certification</strong><br>RapidMiner / Altair</p>
+    </div>
+
+     <!-- Fourth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Data Engineering Professional Certication_page-0001.jpg" target="_blank">
+        <img src="certifications/Data Engineering Professional Certication_page-0001.jpg" 
+             alt="Data Engineering Professional Certification">
+      </a>
+      <p><strong>Data Engineering Professional Certification</strong><br>RapidMiner / Altair</p>
+    </div>
+
+    <!-- Fifth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Applications & Use Cases Professional Certication_page-0001.jpg" target="_blank">
+        <img src="certifications/Applications & Use Cases Professional Certication_page-0001.jpg" 
+             alt="Applications & Use Cases Professional Certication">
+      </a>
+      <p><strong>Applications & Use Cases Professional Certication</strong><br>RapidMiner / Altair</p>
+    </div>
+
+    <!-- Sixth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Applications & Use Cases Master Certication_page-0001.jpg" target="_blank">
+        <img src="certifications/Applications & Use Cases Master Certication_page-0001.jpg" 
+             alt="Applications & Use Cases Master Certification">
+      </a>
+      <p><strong>Applications & Use Cases Master Certification</strong><br>RapidMiner / Altair</p>
+    </div>
+
+    <!-- Seventh certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Data Engineering Master Certication_page-0001.jpg" target="_blank">
+        <img src="certifications/Data Engineering Master Certication_page-0001.jpg" 
+             alt="Data Engineering Master Certification">
+      </a>
+      <p><strong>Data Engineering Master Certification</strong><br>RapidMiner / Altair</p>
+    </div>
+
+    <!-- Eightth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Platform Administration Master Certication_page-0001.jpg" target="_blank">
+        <img src="certifications/Platform Administration Master Certication_page-0001.jpg" 
+             alt="Platform Administration Master Certication">
+      </a>
+      <p><strong>Platform Administration Master Certication</strong><br>RapidMiner / Altair</p>
+    </div>
+
+    <!-- Nineth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Tata Certificate_page-0001.jpg" target="_blank">
+        <img src="certifications/Tata Certificate_page-0001.jpg" 
+             alt="GenAI Powered Data Analytics Job Simulation">
+      </a>
+      <p><strong>GenAI Powered Data Analytics Job Simulation</strong><br>Forage / Tata</p>
+    </div>
+
+    <!-- Tenth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Spoken Tutorial Python Certificate.jpg" target="_blank">
+        <img src="certifications/Spoken Tutorial Python Certificate.jpg" 
+             alt="Spoken Tutorial Python Certificate">
+      </a>
+      <p><strong>Spoken Tutorial Python Certificate</strong><br>Spoken Tutorial / IIT</p>
+    </div>
+
+    <!-- Eleventh certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Spoken Tutorial C certificate.jpg" target="_blank">
+        <img src="certifications/Spoken Tutorial C certificate.jpg" 
+             alt="Spoken Tutorial C Certificate">
+      </a>
+      <p><strong>Spoken Tutorial C Certificate</strong><br>Spoken Tutorial / IIT</p>
+    </div>
+
+    <!-- Twelveth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Spoken Tutorial C++ Certificate.jpg" target="_blank">
+        <img src="certifications/Spoken Tutorial C++ Certificate.jpg" 
+             alt="Spoken Tutorial C++ Certificate">
+      </a>
+      <p><strong>Spoken Tutorial C++ Certificate</strong><br>Spoken Tutorial / IIT</p>
+    </div>
+
+    
+    <!-- Thirteenth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Thumbnails(vertical certificates)/Google Andriod Developer Virtual Internship.jpg" target="_blank">
+        <img src="certifications/Thumbnails(vertical certificates)/Google Andriod Developer Virtual Internship.jpg" 
+             alt="Google Andriod Developer Virtual Internship">
+      </a>
+      <p><strong>Google Andriod Developer Virtual Internship</strong><br>Google for Developers / Eduskills</p>
+    </div>
+
+    <!-- Fourteenth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Thumbnails(vertical certificates)/Postman APLI Fundamentals Certificate_page-0001.jpg" target="_blank">
+        <img src="certifications/Thumbnails(vertical certificates)/Postman APLI Fundamentals Certificate_page-0001.jpg" 
+             alt="Postman APLI Fundamentals Certificate">
+      </a>
+      <p><strong>Postman APLI Fundamentals Certificate</strong><br> Postman</p>
+    </div>
+
+    <!-- Fifteenth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Oracle Java Programming Certification.jpg" target="_blank">
+        <img src="certifications/Oracle Java Programming Certification.jpg" 
+             alt="Oracle Java Programming Certificate">
+      </a>
+      <p><strong>Oracle Java Programming Certificate</strong><br>Oracle</p>
+    </div>
+
+    <!-- Sixteenth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Gen AI Course(Gen AI Study Jams).jpg" target="_blank">
+        <img src="certifications/Gen AI Course(Gen AI Study Jams).jpg" 
+             alt="Gen AI Course(Gen AI Study Jams)">
+      </a>
+      <p><strong>Gen AI Course(Gen AI Study Jams)</strong><br>Generative AI</p> 
+    </div>
+
+     <!-- Seventeenth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Thumbnails(vertical certificates)/AWS Academy CLOUD VIRTUAL INTERNSHIP.jpg" target="_blank">
+        <img src="CERTIFICATIONS/Thumbnails(vertical certificates)/AWS Academy CLOUD VIRTUAL INTERNSHIP.jpg" 
+             alt="AWS Academy CLOUD VIRTUAL INTERNSHIP">
+      </a>
+      <p><strong>AWS Academy CLOUD VIRTUAL INTERNSHIP</strong><br>AWS & Eduskills</p> 
+    </div>
+
+    <!-- Eighteenth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/AWS Academy CLOUD ARCHITECTING.jpg" target="_blank">
+        <img src="certifications/AWS Academy CLOUD ARCHITECTING.jpg" 
+             alt="AWS Academy CLOUD ARCHITECTING">
+      </a>
+      <p><strong>AWS Academy CLOUD ARCHITECTING</strong><br>AWS</p> 
+    </div>
+
+    <!-- Nineteenth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/AWS Academy CLOUD FOUNDATIONS.jpg" target="_blank">
+        <img src="certifications/AWS Academy CLOUD FOUNDATIONS.jpg" 
+             alt="AWS Academy CLOUD FOUNDATIONS">
+      </a>
+      <p><strong>AWS Academy CLOUD FOUNDATIONS</strong><br>AWS</p> 
+    </div>
+
+    <!-- Twenteeth certificate -->
+    <div class="certificate-card">
+      <a href="certifications/udemy portfolio certificate_page-0001.jpg" target="_blank">
+        <img src="certifications/udemy portfolio certificate_page-0001.jpg" 
+             alt="Udemy portfolio Certificate">
+      </a>
+      <p><strong>Udemy Portfolio Certificate</strong><br>UDEMY</p> 
+    </div>
+
+    <!-- 21th certificate -->
+    <div class="certificate-card">
+      <a href="certifications/SIH College Level Certififate.jpg" target="_blank">
+        <img src="certifications/SIH College Level Certififate.jpg" 
+             alt="SIH College Level Certififate">
+      </a>
+      <p><strong>SIH</strong><br></p> 
+    </div>
+
+    <!-- 22th certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Data Science for Engineers_page-0001.jpg" target="_blank">
+        <img src="certifications/Data Science for Engineers_page-0001.jpg" 
+             alt="Data Science for Engineers">
+      </a>
+      <p><strong>Data Science For Engineers</strong><br>NPTEL</p> 
+    </div>
+
+    <!-- 23th certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Python for Data Science_page-0001.jpg" target="_blank">
+        <img src="certifications/Python for Data Science_page-0001.jpg" 
+             alt="Python For Data Science">
+      </a>
+      <p><strong>Python For Data Science</strong><br>NPTEL</p> 
+    </div>
+
+    <!-- 24th certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Hack2skill volunteer.png" target="_blank">
+        <img src="certifications/Hack2skill volunteer.png" 
+             alt="Hack2skill Volunteering">
+      </a>
+      <p><strong>GDG</strong><br></p> 
+    </div>
+
+    <!-- 25th certificate -->
+    <div class="certificate-card">
+      <a href="certifications/Gemini Certified Student Certificate_page-0001.jpg" target="_blank">
+        <img src="certifications/Gemini Certified Student Certificate_page-0001.jpg" 
+             alt="Gemini Certified Student Certificate">
+      </a>
+      <p><strong>Gemini Certified</strong><br>Google</p> 
+    </div>
+
+    <!-- 26th certificate -->
+    <div class="certificate-card">
+      <a href="certifications/html spoken tutorial_page-0001.jpg" target="_blank">
+        <img src="certifications/html spoken tutorial_page-0001.jpg" 
+             alt="Spoken tutorial HTML Certificate">
+      </a>
+      <p><strong>Spoken tutorial HTML Certificate</strong><br>Spoken Tutorial / IIT</p> 
+  </div>
+</div>
+
+    </div> <!-- close .certificate-grid -->
+  </div> <!-- close #certificates -->
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="contact-container">
+        <h2 id="contact-heading">Contact Me</h2>
+        <p>If you’d like to get in touch — whether for collaboration, feedback, or just a chat — send a message below.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text" placeholder="" required />
+
+          <label for="email">Your Email</label>
+          <input id="email" name="email" type="email" placeholder="" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" id="sendBtn">Send Message</button>
+          </div>
+
+          <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+        </form>
+
+        <div class="contact-details">
+          <p><strong>Email:</strong> <a href="mailto:nikhil@example.com">nhkhairnar11122004@gmail.com</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/911234567890" target="_blank" rel="noopener noreferrer">+91 98229 65256</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nikhil-khairnar-b34163326/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/nikhil-khairnar-b34163326/</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p>&copy; <span id="year"></span> Nikhil Khairnar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+  <!-- App script (will update with improved JS in the next step) -->
+  <script src="script.js" defer></script>
+
+
+</body>
+</html>
+
+<div class="logo-block">
+  <a href="#home" class="logo">MyPortfolio</a>
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+    🌙
+  </button>
+</div>
+
+<!-- Certificate Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span class="lightbox-close">&times;</span>
+  <a id="lightbox-download" class="lightbox-download" href="#" download title="Download Certificate">⬇</a>
+  <img class="lightbox-content" id="lightbox-img" alt="Certificate preview">
+  <div id="lightbox-caption"></div>
+</div>
